@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <UseWindowsForms>true</UseWindowsForms>
+        <UseWPF>true</UseWPF>
+        <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    </PropertyGroup>
+    <PropertyGroup>
+        <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+        <SignAssembly>true</SignAssembly>
+        <AssemblyOriginatorKeyFile>
+        </AssemblyOriginatorKeyFile>
+        <RunPostBuildEvent>OnOutputUpdated</RunPostBuildEvent>
+        <DelaySign>false</DelaySign>
+    </PropertyGroup>
+    <PropertyGroup>
+        <RootDir>..\..\..\</RootDir>
+    </PropertyGroup>
+    <Import Project="..\build_config.props" />
+    <Import Project="..\acad_path.props" />
+    <ItemGroup>
+        <Reference Include="acdbmgd">
+            <Name>acdbmgd</Name>
+            <Private>False</Private>
+            <HintPath>$(ACMODELAPI)AcDbMgd.dll</HintPath>
+        </Reference>
+        <Reference Include="acmgd">
+            <Name>acmgd</Name>
+            <Private>False</Private>
+            <HintPath>$(ACNETAPI)AcMgd.dll</HintPath>
+        </Reference>
+        <Reference Include="accoremgd">
+            <Name>accoremgd</Name>
+            <Private>False</Private>
+            <HintPath>$(ACCOREAPI)AcCoreMgd.dll</HintPath>
+        </Reference>
+        <Reference Include="Autodesk.AutoCAD.Interop">
+            <HintPath>$(OBJECTAPI)Autodesk.AutoCAD.Interop.dll</HintPath>
+            <EmbedInteropTypes>True</EmbedInteropTypes>
+        </Reference>
+        <Reference Include="Autodesk.AutoCAD.Interop.Common">
+            <HintPath>$(OBJECTAPI)Autodesk.AutoCAD.Interop.Common.dll</HintPath>
+            <EmbedInteropTypes>True</EmbedInteropTypes>
+        </Reference>
+        <Reference Include="ICSharpCode.SharpZipLib">
+            <HintPath>$(SHARPAPI)ICSharpCode.SharpZipLib.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+</Project>

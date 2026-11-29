@@ -1,0 +1,60 @@
+﻿using Avalonia.Controls;
+using Avalonia.Markup.Xaml;
+using Avalonia.Platform.Storage;
+
+namespace AvaloniaGUI;
+
+public partial class MainWindow : Window
+{
+    private readonly TextBlock _selectedFileText;
+    private readonly Button _evaluateButton;
+
+    public MainWindow()
+    {
+        InitializeComponent();
+
+        _selectedFileText = this.FindControl<TextBlock>("SelectedFileText")
+            ?? throw new InvalidOperationException("SelectedFileText was not found.");
+        _evaluateButton = this.FindControl<Button>("EvaluateButton")
+            ?? throw new InvalidOperationException("EvaluateButton was not found.");
+
+        var browseButton = this.FindControl<Button>("BrowseButton")
+            ?? throw new InvalidOperationException("BrowseButton was not found.");
+        browseButton.Click += BrowseDwg;
+    }
+
+    private void InitializeComponent()
+    {
+        AvaloniaXamlLoader.Load(this);
+    }
+
+    private async void BrowseDwg(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        var dwgType = new FilePickerFileType("Civil 3D Drawings")
+        {
+            Patterns = new[] { "*.dwg" }
+        };
+
+        var options = new FilePickerOpenOptions
+        {
+            Title = "Select Civil 3D Drawing",
+            AllowMultiple = false,
+            FileTypeFilter = new[] { dwgType }
+        };
+
+        var files = await StorageProvider.OpenFilePickerAsync(options);
+        if (files.Count == 0)
+        {
+            return;
+        }
+
+        var selectedFile = files[0];
+        if (!selectedFile.Name.EndsWith(".dwg", StringComparison.OrdinalIgnoreCase))
+        {
+            return;
+        }
+
+        _selectedFileText.Text = selectedFile.Name;
+        _evaluateButton.IsEnabled = true;
+    }
+}

@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\GettingStarted.csproj",
-      "projectName": "GettingStarted",
-      "projectPath": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\GettingStarted.csproj",
+      "projectUniqueName": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\Civil3DReader.csproj",
+      "projectName": "Civil3DReader",
+      "projectPath": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\Civil3DReader.csproj",
       "packagesPath": "C:\\Users\\james\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\obj\\",
       "projectStyle": "PackageReference",

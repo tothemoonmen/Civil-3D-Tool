@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+  <AUTOCAD_MAJORVERSION>26</AUTOCAD_MAJORVERSION>
+  
+  <ObjectArx>C:\ObjectARX 2027</ObjectArx>
+  <ObjectArxInc>$(ObjectArx)\inc</ObjectArxInc>
+  <ObjectArxInc64>$(ObjectArx)\inc-x64</ObjectArxInc64>
+  <ObjectArxLib64>$(ObjectArx)\lib-x64</ObjectArxLib64>
+  <AcadShared>C:\Program Files\Common Files\Autodesk Shared</AcadShared>
+  <Civil3DShared>$(AcadShared)\Civil Engineering 139</Civil3DShared>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <BuildMacro Include="AUTOCAD_MAJORVERSION">
+      <Value>$(AUTOCAD_MAJORVERSION)</Value>
+    </BuildMacro>
+  </ItemGroup>
+  
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <AdditionalIncludeDirectories>$(ObjectArxInc);$(ObjectArxInc64);$(AcadShared);$(Civil3DShared);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(ObjectArxLib64);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+</Project>

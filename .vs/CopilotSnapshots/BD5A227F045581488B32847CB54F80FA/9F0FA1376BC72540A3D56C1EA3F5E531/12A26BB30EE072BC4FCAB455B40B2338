@@ -1,0 +1,88 @@
+﻿using Avalonia.Controls;
+using Avalonia.Markup.Xaml;
+using AvaloniaGUI;
+using System;
+using System.Data;
+using System.Threading.Tasks;
+using static Microsoft.IO.RecyclableMemoryStreamManager;
+
+namespace GUI_Model_1.Views
+
+open System
+open Avalonia.Controls
+open Avalonia.Markup.Xaml
+open Avalonia.Platform.Storage
+open GUI_Model_1.ViewModels
+
+type MainWindow() as this =
+    inherit Window()
+
+    // Initialize the window
+    do
+        AvaloniaXamlLoader.Load(this)
+
+        // Find the Browse Files button
+        let browseButton =
+            this.FindControl<Button>("BrowseButton")
+
+        // Run the file picker when clicked
+        browseButton.Click.Add(fun _ ->
+            this.BrowseDwg()
+        )
+
+    // Function to browse for DWG files
+    member private this.BrowseDwg() =
+
+        task {
+
+            // Define the allowed file type
+            let dwgType =
+                FilePickerFileType("Civil 3D Drawings")
+
+            dwgType.Patterns<- ["*.dwg"]
+
+            // Configure the file picker
+            let options = FilePickerOpenOptions()
+
+            options.Title<- "Select Civil 3D Drawing"
+            options.AllowMultiple<- false
+            options.FileTypeFilter<- [dwgType]
+
+            // Open the Windows file browser
+            let! files =
+                this.StorageProvider.OpenFilePickerAsync(options)
+
+            // Check whether a file was selected
+            if files.Count > 0 then
+
+                let selectedFile = files.[0]
+
+                // Verify the file is a DWG
+                if selectedFile.Name.EndsWith(
+                    ".dwg",
+                    StringComparison.OrdinalIgnoreCase
+                ) then
+
+                    // Update the ViewModel
+                    match this.DataContext with
+                    | :? MainViewModel as vm ->
+                        vm.SelectedFile <- selectedFile.Name
+                    | _ ->
+                        // Fallback if DataContext is missing
+                        let fileText =
+                            this.FindControl<TextBlock>(
+                                "SelectedFileText"
+                            )
+
+                        fileText.Text <- selectedFile.Name
+
+                    // Enable the Evaluate button
+                    let evaluateButton =
+                        this.FindControl<Button>(
+                            "EvaluateButton"
+                        )
+
+                    evaluateButton.IsEnabled <- true
+        }
+        |> ignore
+"""

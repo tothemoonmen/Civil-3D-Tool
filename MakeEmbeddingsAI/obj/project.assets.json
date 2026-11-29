@@ -1396,7 +1396,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "CommunityToolKit.VectorData.InMemory >= 1.0.1",
+      "CommunityToolkit.VectorData.InMemory >= 1.0.1",
       "Microsoft.Extensions.AI >= 11.0.1",
       "Microsoft.Extensions.AI.OpenAI >= 11.0.1",
       "Microsoft.Extensions.Configuration >= 11.0.0",
@@ -1405,23 +1405,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\AMYES\\.nuget\\packages\\": {},
+    "C:\\Users\\james\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AMYES\\RCT\\Civil-3D-Tool\\MakeEmbeddingsAI\\MakeEmbeddingsAI.csproj",
+      "projectUniqueName": "C:\\Users\\james\\source\\repos\\MakeEmbeddingsAI\\MakeEmbeddingsAI.csproj",
       "projectName": "MakeEmbeddingsAI",
-      "projectPath": "C:\\Users\\AMYES\\RCT\\Civil-3D-Tool\\MakeEmbeddingsAI\\MakeEmbeddingsAI.csproj",
-      "packagesPath": "C:\\Users\\AMYES\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AMYES\\RCT\\Civil-3D-Tool\\MakeEmbeddingsAI\\obj\\",
+      "projectPath": "C:\\Users\\james\\source\\repos\\MakeEmbeddingsAI\\MakeEmbeddingsAI.csproj",
+      "packagesPath": "C:\\Users\\james\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\james\\source\\repos\\MakeEmbeddingsAI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\AMYES\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\james\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1430,6 +1430,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -1456,7 +1457,7 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
-          "CommunityToolKit.VectorData.InMemory": {
+          "CommunityToolkit.VectorData.InMemory": {
             "target": "Package",
             "version": "[1.0.1, )"
           },

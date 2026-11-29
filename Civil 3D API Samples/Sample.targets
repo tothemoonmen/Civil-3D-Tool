@@ -1,0 +1,6 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
+	<OldToolsVersion>2.0</OldToolsVersion>
+  </PropertyGroup>
+</Project>

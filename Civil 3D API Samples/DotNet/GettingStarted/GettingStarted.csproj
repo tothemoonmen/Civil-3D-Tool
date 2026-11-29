@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+  </PropertyGroup>
+  <Import Project="..\..\build_config.props" />
+  <Import Project="..\..\acad_path.props" />
+  <ItemGroup>
+    <Reference Include="acdbmgd">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(ACMODELAPI)\acdbmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="acmgd">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(ACMODELAPI)\acmgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="accoremgd">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(ACMODELAPI)\accoremgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AecBaseMgd">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(OMFAPI)\AecBaseMgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AeccDbMgd">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(CIVILAPI)\AeccDbMgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Class1 step 4.cs" />
+    <Compile Remove="Class1 step 5.cs" />
+    <Compile Remove="Class1 step 6.cs" />
+    <Compile Remove="Class1 step 7.cs" />
+  </ItemGroup>
+</Project>

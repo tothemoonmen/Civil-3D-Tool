@@ -1,0 +1,7 @@
+
+LIBRARY      "C3DManagedExample.arx"
+
+EXPORTS
+	acrxEntryPoint		PRIVATE
+	acrxGetApiVersion	PRIVATE
+

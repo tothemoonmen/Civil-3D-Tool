@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  
+  <PropertyGroup Condition=" '$(RootDir)' == '' ">
+    <RootDir>$(MSBuildThisFileDirectory)..\..\..\</RootDir>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <ACMODELAPI Condition=" '$(ACMODELAPI)' == '' ">$(RootDir)</ACMODELAPI>
+    <ACNETAPI  Condition=" '$(ACNETAPI)' == '' ">$(ACMODELAPI)</ACNETAPI>
+    <ACCOREAPI  Condition=" '$(ACCOREAPI)' == '' ">$(ACMODELAPI)</ACCOREAPI>
+    <OMFAPI Condition=" '$(OMFAPI)' == '' ">$(ACMODELAPI)ACA\</OMFAPI>
+    <CIVILAPI Condition=" '$(CIVILAPI)' == '' ">$(ACMODELAPI)C3D\</CIVILAPI>
+    <OBJECTAPI Condition=" '$(OBJECTAPI)' == '' ">$(ACMODELAPI)</OBJECTAPI>
+    <SHARPAPI Condition=" '$(SHARPAPI)' == '' ">$(CIVILAPI)</SHARPAPI>
+  </PropertyGroup>
+
+  <ItemGroup Condition=" '$(UsingMicrosoftNETSdk)' == 'true' or '$(CLRSupport)' == 'NetCore' ">
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+  </ItemGroup>
+
+  <ItemDefinitionGroup Condition=" '$(CLRSupport)' == 'NetCore' ">
+    <ClCompile>
+      <DisableSpecificWarnings>4945;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+  </ItemDefinitionGroup>
+
+</Project>

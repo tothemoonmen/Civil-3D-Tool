@@ -1,0 +1,164 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:AvaloniaGUI"
+        x:Class="AvaloniaGUI.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Title="Regulatory Compliance Tool"
+        Width="850"
+        Height="750"
+        MinWidth="600"
+        MinHeight="550"
+        Background="White">
+
+	<!-- Scrollable Main Content -->
+	<ScrollViewer VerticalScrollBarVisibility="Auto">
+
+		<Border Margin="30"
+                Padding="25"
+                Background="White"
+                BorderBrush="#E5E5E5"
+                BorderThickness="1"
+                CornerRadius="20">
+
+			<StackPanel Spacing="25">
+
+				<!-- Application Title -->
+				<TextBlock
+                    Text="Regulatory Compliance Tool"
+                    FontSize="24"
+                    FontWeight="SemiBold"
+                    Foreground="#111111"/>
+
+				<!-- Import Heading -->
+				<StackPanel Spacing="12">
+
+					<TextBlock
+                        Text="Import Civil 3D Drawing"
+                        FontSize="22"
+                        FontWeight="SemiBold"
+                        Foreground="#111111"/>
+
+					<TextBlock
+                        Text="Select a DWG file for your regulatory compliance evaluation."
+                        FontSize="15"
+                        Foreground="#777777"
+                        TextWrapping="Wrap"/>
+
+				</StackPanel>
+
+				<!-- Drawing Upload Area -->
+				<Border
+                    BorderBrush="#DDDDDD"
+                    BorderThickness="1"
+                    CornerRadius="18"
+                    Padding="35"
+                    Background="#FAFAFA">
+
+					<StackPanel
+                        Spacing="15"
+                        HorizontalAlignment="Center">
+
+						<!-- Upload Symbol -->
+						<TextBlock
+                            Text="↑"
+                            FontSize="36"
+                            FontWeight="Bold"
+                            Foreground="#666666"
+                            HorizontalAlignment="Center"/>
+
+						<!-- Upload Heading -->
+						<TextBlock
+                            Text="Select a drawing"
+                            FontSize="21"
+                            FontWeight="SemiBold"
+                            Foreground="#111111"
+                            HorizontalAlignment="Center"/>
+
+						<TextBlock
+                            Text="Accepted format: .dwg"
+                            FontSize="14"
+                            Foreground="#999999"
+                            HorizontalAlignment="Center"/>
+
+						<!-- Browse Files Button -->
+						<Button
+                            x:Name="BrowseButton"
+                            Content="Browse Files"
+                            Background="#111111"
+                            Foreground="White"
+                            FontSize="16"
+                            FontWeight="SemiBold"
+                            Padding="24,12"
+                            CornerRadius="25"
+                            HorizontalAlignment="Center"/>
+
+					</StackPanel>
+				</Border>
+
+				<!-- Selected File -->
+				<StackPanel
+                    Orientation="Horizontal"
+                    Spacing="12">
+
+					<TextBlock
+                        Text="File:"
+                        FontSize="16"
+                        Foreground="#777777"/>
+
+					<TextBlock
+                        x:Name="SelectedFileText"
+                        Text="{Binding SelectedFile}"
+                        FontSize="16"
+                        Foreground="#777777"
+                        TextWrapping="Wrap"/>
+
+				</StackPanel>
+
+				<!-- Evaluation Request Section -->
+				<StackPanel Spacing="12">
+
+					<!-- Section Heading -->
+					<TextBlock
+                        Text="What would you like to evaluate?"
+                        FontSize="20"
+                        FontWeight="SemiBold"
+                        Foreground="#111111"/>
+
+					<!-- Instructions -->
+					<TextBlock
+                        Text="Describe the regulations or drawing features you want the RCT to check."
+                        FontSize="14"
+                        Foreground="#777777"
+                        TextWrapping="Wrap"/>
+
+					<!-- User Input Box -->
+					<TextBox
+                        x:Name="UserRequestBox"
+                        Text="{Binding UserRequest, Mode=TwoWay}"
+                        Watermark="Example: Check sewer pipe diameters and slopes."
+                        AcceptsReturn="True"
+                        TextWrapping="Wrap"
+                        MinHeight="110"
+                        Padding="12"
+                        FontSize="15"/>
+
+				</StackPanel>
+
+				<!-- Evaluate Drawing Button -->
+				<Button
+                    x:Name="EvaluateButton"
+                    Content="Evaluate Drawing"
+                    IsEnabled="True"
+                    HorizontalAlignment="Stretch"
+                    HorizontalContentAlignment="Center"
+                    Background="#111111"
+                    Foreground="White"
+                    FontSize="17"
+                    FontWeight="SemiBold"
+                    Padding="15"
+                    CornerRadius="25"/>
+
+			</StackPanel>
+		</Border>
+	</ScrollViewer>
+</Window>

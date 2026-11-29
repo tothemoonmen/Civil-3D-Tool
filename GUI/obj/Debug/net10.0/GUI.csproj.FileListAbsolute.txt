@@ -1,0 +1,16 @@
+C:\Users\james\source\repos\GUI\bin\Debug\net10.0\GUI.exe
+C:\Users\james\source\repos\GUI\bin\Debug\net10.0\GUI.deps.json
+C:\Users\james\source\repos\GUI\bin\Debug\net10.0\GUI.runtimeconfig.json
+C:\Users\james\source\repos\GUI\bin\Debug\net10.0\GUI.dll
+C:\Users\james\source\repos\GUI\bin\Debug\net10.0\GUI.pdb
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.AssemblyInfoInputs.cache
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.AssemblyInfo.cs
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.csproj.CoreCompileInputs.cache
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.sourcelink.json
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.dll
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\refint\GUI.dll
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.pdb
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.genruntimeconfig.cache
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\ref\GUI.dll
+C:\Users\james\source\repos\GUI\obj\Debug\net10.0\GUI.csproj.Up2Date

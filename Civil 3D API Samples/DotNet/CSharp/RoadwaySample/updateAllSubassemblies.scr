@@ -1,0 +1,6 @@
+(setvar "FILEDIA" 0)
+netload
+"RoadwaySample.dll"
+updateAllSubassemblies
+(setvar "FILEDIA" 1)
+_.qsave

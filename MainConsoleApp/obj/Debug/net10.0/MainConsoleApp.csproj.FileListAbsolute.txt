@@ -1,0 +1,16 @@
+C:\Users\james\source\repos\MainConsoleApp\bin\Debug\net10.0\MainConsoleApp.exe
+C:\Users\james\source\repos\MainConsoleApp\bin\Debug\net10.0\MainConsoleApp.deps.json
+C:\Users\james\source\repos\MainConsoleApp\bin\Debug\net10.0\MainConsoleApp.runtimeconfig.json
+C:\Users\james\source\repos\MainConsoleApp\bin\Debug\net10.0\MainConsoleApp.dll
+C:\Users\james\source\repos\MainConsoleApp\bin\Debug\net10.0\MainConsoleApp.pdb
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.AssemblyInfoInputs.cache
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.AssemblyInfo.cs
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.sourcelink.json
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.dll
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\refint\MainConsoleApp.dll
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.pdb
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainConsoleApp.genruntimeconfig.cache
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\ref\MainConsoleApp.dll
+C:\Users\james\source\repos\MainConsoleApp\obj\Debug\net10.0\MainCons.5C98C2C7.Up2Date

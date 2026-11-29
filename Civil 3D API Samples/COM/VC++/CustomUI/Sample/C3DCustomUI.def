@@ -1,0 +1,7 @@
+; C3DCustomUI.def : Declares the module parameters for the DLL.
+
+LIBRARY      "C3DCustomUI.arx"
+
+EXPORTS
+	acrxEntryPoint      PRIVATE
+	acrxGetApiVersion	PRIVATE
