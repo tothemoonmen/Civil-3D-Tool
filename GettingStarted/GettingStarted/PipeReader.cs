@@ -44,7 +44,7 @@ namespace Civil3DReader
         }
 
         [CommandMethod("GetPipeInfo")]
-        public void GetPipeInfo()
+        public List<PipeInfo> GetPipeInfo()
         {
             Document document = Application.DocumentManager.MdiActiveDocument;
             CivilDocument civilDocument = CivilApplication.ActiveDocument;
@@ -120,6 +120,7 @@ namespace Civil3DReader
             }
 
             document.Editor.WriteMessage("\nPipe information complete.\n");
+            return pipeInfo;
         }
         #endregion
     }
