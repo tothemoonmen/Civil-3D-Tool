@@ -1,14 +1,21 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Reflection;
+
 using Autodesk.AutoCAD.Runtime;
 using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.Civil.ApplicationServices;
 using Autodesk.Civil.DatabaseServices;
 
+using System.IO;
+using System.Linq;
+using System.Text.Json;
+
 namespace Civil3DReader
 {
+
+    //Creates a framework(? Nor sure this is the correct noun)
     public sealed class PipeInfo
     {
         public ObjectId ObjectId { get; init; }
@@ -23,28 +30,30 @@ namespace Civil3DReader
 
         public void Initialize()
         {
+            //Code that runs when you load this program in Civil3D
             Application.DocumentManager.MdiActiveDocument.Editor.WriteMessage("Program Working");
             //throw new System.Exception("The method or operation is not implemented.");
         }
 
         public void Terminate()
         {
-            //throw new System.Exception("The method or operation is not implemented.");
+            //Code that runs when you close Civil3D
         }
 
+        //Typing Helloworld in the Civil3D console triggers this method. It then outputs Hello WOrld on the command console
         [CommandMethod("HelloWorld")]
         public void HelloWorld()
         {
             Application.DocumentManager.MdiActiveDocument.Editor.WriteMessage("\nHello World!\n");
             CivilDocument doc = Autodesk.Civil.ApplicationServices.CivilApplication.ActiveDocument;
-            ObjectIdCollection alignments = doc.GetAlignmentIds();
-            ObjectIdCollection sites = doc.GetSiteIds();
-            String docInfo = String.Format("\nHello World!\nThis document has {0} alignments and {1} sites.\n", alignments.Count, sites.Count);
+            String docInfo = String.Format("\nHello World!\n");
             Application.DocumentManager.MdiActiveDocument.Editor.WriteMessage(docInfo);
         }
 
+
+        //Typing GetPipeInfo in the Civil3D console triggers this method. It then outputs all the pipe information on the command console and puts it in a JSON file in the same place as the drawing file.w
         [CommandMethod("GetPipeInfo")]
-        public List<PipeInfo> GetPipeInfo()
+        public void GetPipeInfo()
         {
             Document document = Application.DocumentManager.MdiActiveDocument;
             CivilDocument civilDocument = CivilApplication.ActiveDocument;
@@ -65,8 +74,7 @@ namespace Civil3DReader
 
                     foreach (ObjectId pipeId in network.GetPipeIds())
                     {
-                        Pipe? pipe =
-                            transaction.GetObject(pipeId, OpenMode.ForRead) as Pipe;
+                        Pipe? pipe = transaction.GetObject(pipeId, OpenMode.ForRead) as Pipe;
 
                         if (pipe is null)
                         {
@@ -104,6 +112,37 @@ namespace Civil3DReader
 
             Pipes = pipeInfo;
 
+            string outputDirectory = Path.GetDirectoryName(document.Name)?? Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+
+            string drawingName = Path.GetFileNameWithoutExtension(document.Name);
+
+            if (string.IsNullOrWhiteSpace(drawingName))
+            {
+                drawingName = "Civil3D-Drawing";
+            }
+
+            string jsonFilePath = Path.Combine(outputDirectory,$"{drawingName}.pipes.json");
+
+            var jsonPipeInfo = pipeInfo.Select(info => new
+            {
+                // Store ObjectId as text because ObjectId is only meaningful
+                // inside the current AutoCAD/Civil 3D database.
+                ObjectId = info.ObjectId.ToString(),
+                info.Properties
+            });
+
+            JsonSerializerOptions jsonOptions = new()
+            {
+                WriteIndented = true
+            };
+
+            string json = JsonSerializer.Serialize(jsonPipeInfo, jsonOptions);
+
+            File.WriteAllText(jsonFilePath, json);
+
+            document.Editor.WriteMessage(
+                $"\nPipe information written to:\n{jsonFilePath}\n");
+
             document.Editor.WriteMessage(
                 $"\nFound {Pipes.Count} pipe(s).\n");
 
@@ -120,7 +159,6 @@ namespace Civil3DReader
             }
 
             document.Editor.WriteMessage("\nPipe information complete.\n");
-            return pipeInfo;
         }
         #endregion
     }

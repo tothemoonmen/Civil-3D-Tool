@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MainConsoleApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f624e237621690f657d5f0632463e5aa16c6d418")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a47fa7d09a51379f364a66b0219b4bdfcf306d2a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MainConsoleApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MainConsoleApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

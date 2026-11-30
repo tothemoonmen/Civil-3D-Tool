@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\james\\source\\repos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B3777EA-F15D-436A-B4A4-2C5B8D5E33BB}|MainConsoleApp\\MainConsoleApp.csproj|c:\\users\\james\\source\\repos\\mainconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B3777EA-F15D-436A-B4A4-2C5B8D5E33BB}|MainConsoleApp\\MainConsoleApp.csproj|solutionrelative:mainconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BEA851DF-8162-4E37-934A-96B430CB59DE}|AvaloniaGUI\\AvaloniaGUI.csproj|c:\\users\\james\\source\\repos\\avaloniagui\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEA851DF-8162-4E37-934A-96B430CB59DE}|AvaloniaGUI\\AvaloniaGUI.csproj|solutionrelative:avaloniagui\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5896B222-04BB-9B9A-993A-B6B2650C6721}|GettingStarted\\GettingStarted\\Civil3DReader.csproj|c:\\users\\james\\source\\repos\\gettingstarted\\gettingstarted\\pipereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,12 +19,12 @@
       "RelativeMoniker": "D:0:0:{BEA851DF-8162-4E37-934A-96B430CB59DE}|AvaloniaGUI\\AvaloniaGUI.csproj|solutionrelative:avaloniagui\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BEA851DF-8162-4E37-934A-96B430CB59DE}|AvaloniaGUI\\AvaloniaGUI.csproj|c:\\users\\james\\source\\repos\\avaloniagui\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BEA851DF-8162-4E37-934A-96B430CB59DE}|AvaloniaGUI\\AvaloniaGUI.csproj|solutionrelative:avaloniagui\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5896B222-04BB-9B9A-993A-B6B2650C6721}|GettingStarted\\GettingStarted\\Civil3DReader.csproj|c:\\users\\james\\source\\repos\\gettingstarted\\gettingstarted\\civil3dreader.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{5896B222-04BB-9B9A-993A-B6B2650C6721}|GettingStarted\\GettingStarted\\Civil3DReader.csproj|solutionrelative:gettingstarted\\gettingstarted\\civil3dreader.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3777EA-F15D-436A-B4A4-2C5B8D5E33BB}|MainConsoleApp\\MainConsoleApp.csproj|c:\\users\\james\\source\\repos\\mainconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3777EA-F15D-436A-B4A4-2C5B8D5E33BB}|MainConsoleApp\\MainConsoleApp.csproj|solutionrelative:mainconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BEA851DF-8162-4E37-934A-96B430CB59DE}|AvaloniaGUI\\AvaloniaGUI.csproj|c:\\users\\james\\source\\repos\\avaloniagui\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
@@ -46,17 +46,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\james\\source\\repos\\MainConsoleApp\\Program.cs",
               "RelativeDocumentMoniker": "MainConsoleApp\\Program.cs",
               "ToolTip": "C:\\Users\\james\\source\\repos\\MainConsoleApp\\Program.cs",
               "RelativeToolTip": "MainConsoleApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T10:57:32.264Z",
               "EditorCaption": ""
@@ -69,7 +69,7 @@
               "RelativeDocumentMoniker": ".github\\copilot-instructions.md",
               "ToolTip": "C:\\Users\\james\\source\\repos\\.github\\copilot-instructions.md",
               "RelativeToolTip": ".github\\copilot-instructions.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
               "WhenOpened": "2026-11-29T10:29:57.309Z",
               "EditorCaption": ""
@@ -83,11 +83,12 @@
               "ToolTip": "C:\\Users\\james\\source\\repos\\AvaloniaGUI\\App.axaml",
               "RelativeToolTip": "AvaloniaGUI\\App.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-29T10:29:07.418Z"
+              "WhenOpened": "2026-11-29T10:29:07.418Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "App.axaml.cs",
               "DocumentMoniker": "C:\\Users\\james\\source\\repos\\AvaloniaGUI\\App.axaml.cs",
               "RelativeDocumentMoniker": "AvaloniaGUI\\App.axaml.cs",
@@ -106,7 +107,7 @@
               "RelativeDocumentMoniker": "AvaloniaGUI\\MainViewModel.cs",
               "ToolTip": "C:\\Users\\james\\source\\repos\\AvaloniaGUI\\MainViewModel.cs",
               "RelativeToolTip": "AvaloniaGUI\\MainViewModel.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAwAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T10:04:17.21Z",
               "EditorCaption": ""
@@ -120,7 +121,8 @@
               "ToolTip": "C:\\Users\\james\\source\\repos\\AvaloniaGUI\\MainWindow.axaml",
               "RelativeToolTip": "AvaloniaGUI\\MainWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-29T10:04:01.913Z"
+              "WhenOpened": "2026-11-29T10:04:01.913Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -142,14 +144,14 @@
               "RelativeDocumentMoniker": "GettingStarted\\GettingStarted\\PipeReader.cs",
               "ToolTip": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\PipeReader.cs",
               "RelativeToolTip": "GettingStarted\\GettingStarted\\PipeReader.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAHoAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T09:55:12.839Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Civil3DReader.csproj",
               "DocumentMoniker": "C:\\Users\\james\\source\\repos\\GettingStarted\\GettingStarted\\Civil3DReader.csproj",
               "RelativeDocumentMoniker": "GettingStarted\\GettingStarted\\Civil3DReader.csproj",
@@ -157,7 +159,8 @@
               "RelativeToolTip": "GettingStarted\\GettingStarted\\Civil3DReader.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-29T09:55:10.794Z"
+              "WhenOpened": "2026-11-29T09:55:10.794Z",
+              "EditorCaption": ""
             }
           ]
         }

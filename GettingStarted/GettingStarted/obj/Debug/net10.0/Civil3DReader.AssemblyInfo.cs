@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Civil3DReader")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+201b2a1ad696da3bd1ba389addfefc03cab2840a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a47fa7d09a51379f364a66b0219b4bdfcf306d2a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Civil3DReader")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Civil3DReader")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
